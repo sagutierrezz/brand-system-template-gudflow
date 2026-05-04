@@ -1,0 +1,100 @@
+{
+  "version": "1.0.0",
+  "brand": "Gudflow",
+  "description": "Sistema tipográfico de 2 familias. Outfit como fuente principal para todo, JetBrains Mono para elementos técnicos.",
+  "fonts": {
+    "primary": {
+      "family": "Outfit",
+      "type": "sans-serif geométrica",
+      "source": "Google Fonts",
+      "url": "https://fonts.google.com/specimen/Outfit",
+      "css-import": "@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');",
+      "css-variable": "--font-primary: 'Outfit', system-ui, sans-serif;",
+      "weights": [400, 500, 600, 700, 800, 900],
+      "usage": "Títulos, subtítulos, cuerpo, labels, CTAs, captions — toda la UI y todos los materiales gráficos",
+      "characteristics": "Geométrica con toque humanista. Tecnológica, clara, excelente legibilidad en mobile."
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "type": "monospace",
+      "source": "JetBrains / Google Fonts",
+      "url": "https://www.jetbrains.com/lp/mono/",
+      "css-variable": "--font-mono: 'JetBrains Mono', monospace;",
+      "usage": "Snippets de código, ejemplos técnicos, métricas en displays, elementos que comuniquen 'tech real'",
+      "never": "No usar para cuerpo general ni en posts de Instagram"
+    }
+  },
+  "scale": {
+    "hero": {
+      "token": "--fs-hero",
+      "css": "clamp(2.5rem, 6vw, 4.5rem)",
+      "range": "40px → 72px",
+      "weight": 900,
+      "color": "#ffffff",
+      "usage": "Headline principal, portada de carrusel"
+    },
+    "h2": {
+      "token": "--fs-h2",
+      "css": "clamp(2rem, 4.5vw, 3.5rem)",
+      "range": "32px → 56px",
+      "weight": 700,
+      "color": "#ffffff o #00d4d4",
+      "usage": "Título de sección, gancho en post"
+    },
+    "h3": {
+      "token": "--fs-h3",
+      "css": "clamp(1.25rem, 2.5vw, 1.75rem)",
+      "range": "20px → 28px",
+      "weight": 600,
+      "color": "#ffffff",
+      "usage": "Subtítulo de card, título de slide en carrusel"
+    },
+    "body": {
+      "token": "--fs-body",
+      "css": "1rem",
+      "size": "16px",
+      "weight": 400,
+      "color": "#e8edf4",
+      "usage": "Cuerpo de texto, desarrollo del post"
+    },
+    "small": {
+      "token": "--fs-small",
+      "css": "0.875rem",
+      "size": "14px",
+      "weight": 500,
+      "color": "#8b9cb5",
+      "usage": "Texto pequeño, captions, notas"
+    },
+    "xs": {
+      "token": "--fs-xs",
+      "css": "0.75rem",
+      "size": "12px",
+      "weight": 400,
+      "color": "#8b9cb5",
+      "usage": "Microcopy, labels, hashtags"
+    }
+  },
+  "hierarchy": {
+    "H1 / Hero": { "weight": "900 o 800", "note": "Para ganchos principales y portadas" },
+    "H2": { "weight": "700", "note": "Títulos de sección" },
+    "H3": { "weight": "600", "note": "Subtítulos y títulos de card" },
+    "Body": { "weight": "400", "note": "Texto regular" },
+    "Label / Caption": { "weight": "500", "note": "Información secundaria" },
+    "Muted": { "weight": "400 + color secundario", "note": "Color #8b9cb5" }
+  },
+  "border-radius": {
+    "sm":   "8px   — botones pequeños, inputs",
+    "md":   "12px  — cards compactas",
+    "lg":   "20px  — cards grandes, secciones",
+    "xl":   "30px  — elementos premium, hero cards",
+    "full": "9999px — píldoras, badges, botones redondeados"
+  },
+  "rules": [
+    "Una sola familia (Outfit) en todos los materiales gráficos — no mezclar con otras sans-serif",
+    "Máximo 2 pesos tipográficos por pieza gráfica",
+    "Sin italics en copy de redes sociales",
+    "JetBrains Mono solo para contextos técnicos puntuales, nunca para cuerpo",
+    "Alineación: izquierda para texto largo, centrada solo para títulos cortos",
+    "Nunca menos de 14px equivalente en materiales para mobile"
+  ]
+}

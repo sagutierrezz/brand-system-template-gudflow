@@ -1,0 +1,127 @@
+{
+  "version": "1.0.0",
+  "brand": "Gudflow",
+  "description": "Sistema de color navy-dark. Fondo azul marino profundo con acento cyan/teal como color de marca.",
+  "primary": {
+    "navy-darkest": {
+      "hex": "#060d18",
+      "role": "fondo-absoluto",
+      "usage": "Fondo hero, máxima profundidad, secciones de impacto"
+    },
+    "navy-dark": {
+      "hex": "#0a1628",
+      "role": "fondo-principal",
+      "usage": "Background principal de todos los materiales — web, posts, slides"
+    },
+    "navy": {
+      "hex": "#0f2233",
+      "role": "fondo-alternado",
+      "usage": "Secciones alternadas, segundo plano"
+    },
+    "navy-light": {
+      "hex": "#162d45",
+      "role": "superficie-elevada",
+      "usage": "Cards, panels, contenedores elevados"
+    },
+    "navy-lighter": {
+      "hex": "#1e3a56",
+      "role": "hover",
+      "usage": "Hover states, bordes internos"
+    },
+    "cyan": {
+      "hex": "#00d4d4",
+      "role": "acento-primario",
+      "usage": "CTAs principales, highlights, elementos activos, palabra clave en posts, color de marca"
+    },
+    "white": {
+      "hex": "#ffffff",
+      "role": "texto-principal",
+      "usage": "Títulos y cuerpo sobre fondos navy"
+    },
+    "off-white": {
+      "hex": "#e8edf4",
+      "role": "texto-cuerpo",
+      "usage": "Párrafos y texto regular sobre fondos oscuros"
+    },
+    "text-gray": {
+      "hex": "#8b9cb5",
+      "role": "texto-terciario",
+      "usage": "Subtítulos, metadata, labels, texto de menor jerarquía"
+    },
+    "text-light": {
+      "hex": "#a8b8cc",
+      "role": "texto-suave",
+      "usage": "Texto de menor jerarquía, placeholders"
+    }
+  },
+  "secondary": {
+    "amber": {
+      "hex": "#ffa502",
+      "role": "acento-secundario",
+      "usage": "Badges de urgencia, advertencias, energía, separación visual. Nunca reemplaza al cyan."
+    },
+    "success": {
+      "hex": "#00d97e",
+      "role": "funcional-exito",
+      "usage": "Confirmaciones, estados positivos"
+    },
+    "error": {
+      "hex": "#ff4757",
+      "role": "funcional-error",
+      "usage": "Errores, estados críticos"
+    }
+  },
+  "effects": {
+    "cyan-subtle": {
+      "hex": "#00d4d414",
+      "opacity": "8%",
+      "usage": "Fondo de cards activas o seleccionadas"
+    },
+    "border-color": {
+      "hex": "#00d4d426",
+      "opacity": "15%",
+      "usage": "Bordes de cards y divisores suaves"
+    },
+    "cyan-glow": {
+      "hex": "#00d4d44d",
+      "opacity": "30%",
+      "usage": "Sombras y glows (efecto neon detrás de elementos importantes)"
+    }
+  },
+  "shadows": {
+    "shadow-sm":   "0 2px 8px rgba(0, 0, 0, 0.2)",
+    "shadow-md":   "0 10px 40px #00d4d426",
+    "shadow-lg":   "0 20px 60px #00d4d433",
+    "shadow-glow": "0 0 30px #00d4d44d"
+  },
+  "combinations": {
+    "principal": {
+      "background": "#0a1628",
+      "text": "#ffffff",
+      "accent": "#00d4d4",
+      "secondary-text": "#8b9cb5"
+    },
+    "card": {
+      "background": "#162d45",
+      "text": "#e8edf4",
+      "border": "#00d4d426"
+    },
+    "cta-invertido": {
+      "background": "#00d4d4",
+      "text": "#060d18"
+    },
+    "amber": {
+      "background": "#0a1628",
+      "text": "#ffffff",
+      "accent": "#ffa502"
+    }
+  },
+  "rules": [
+    "Fondo navy + texto blanco + acento cyan es la combinación base en todos los materiales",
+    "Máximo 3 colores por pieza gráfica",
+    "El cyan #00d4d4 es EL color de Gudflow — usarlo con intención, no en exceso",
+    "El amber #ffa502 es el invitado — nunca reemplaza al cyan como color principal",
+    "No aclarar los fondos navy — mantener la paleta dark-first",
+    "No introducir colores fuera del sistema sin decisión consciente"
+  ]
+}
